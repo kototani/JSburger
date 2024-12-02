@@ -1,239 +1,266 @@
 <!DOCTYPE html>
 <html lang="ja">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-    <link rel="stylesheet" href="assets/stylesheets/reset.css"/>
-    <link rel="stylesheet" href="assets/stylesheets/style.css" />
-    <link href='https://fonts.googleapis.com/css?family=Anton' rel='stylesheet'>
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/micromodal@0.4.10/dist/micromodal.min.css">
-    <!-- スライドJQ -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <!-- メニューJQ -->
-    <script src="https://cdn.jsdelivr.net/npm/micromodal@0.4.10/dist/micromodal.min.js"></script>
-    <!-- フェードインJQ -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.1.1/jquery.min.js"></script>
-    <title>JS Burger</title>
-  </head>
-  <body>
-    <!-- ここから書く -->
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+  <link rel="stylesheet" href="assets/stylesheets/reset.css" />
+  <link rel="stylesheet" href="assets/stylesheets/style.css" />
+  <link href='https://fonts.googleapis.com/css?family=Anton' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/micromodal@0.4.10/dist/micromodal.min.css">
+
+  <!-- スライドJQ -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- メニューJQ -->
+  <script src="https://cdn.jsdelivr.net/npm/micromodal@0.4.10/dist/micromodal.min.js"></script>
+
+  <!-- タイトル -->
+  <title>JS Burger</title>
+  <script src="https://cdn.jsdelivr.net/npm/micromodal@0.4.10/dist/micromodal.min.js"></script>
+  <title>responsive-site</title>
+
+</head>
+
+<body>
+  <!-- ここから書く -->
 
 
   <div class="wrapper">
 
     <div class="menu">
 
-    <!--SPヘッダーメニュー -->
-    <nav class="sp">
+      <!-- SPヘッダーメニュー -->
+      <nav class="sp">
 
-      <header class="sp_menu" type="button" id="js-buttonHamburger" aria-expanded="false">
-        <span class="hamburger-line">
-          <span class="visuallyHidden"></span>
-        </span>
-      </header>
+        <button class="sp_menu" type="button" id="js-buttonHamburger" aria-expanded="false">
 
-      <div class="overlay" id="js-overlay"></div>
-      
-      <div class="modal-container" id="modal-1" aria-hidden="true">
-        <div tabindex="-1" data-micromodal-close>
-          <div role="dialog" aria-modal="true" aria-labelledby="modal-1-title">
-            <div id="modal-1-content">
-              <ul class="hamburger_menu" id="sp-hamburger">
-                <li class="head_menu_content" ><a class="menu-link">HOME</a></li>
-                <li class="head_menu_content" ><a class="menu-link">OUR MENU</a></li>
-                <li class="head_menu_content" ><a class="menu-link">ONLINE STORE</a></li>
-                <li class="head_menu_content" ><a class="menu-link">NEWS</a></li>
-                <li class="head_menu_content" ><a class="menu-link">SHINJUKU</a></li>
-                <li class="head_menu_content" ><a class="menu-link">SHOPLIST</a></li>
-                <li class="head_menu_content" ><a class="menu-link">RECRUIT</a></li>
-              </ul>
+          <span class="hamburger-line">
+            <span class="visuallyHidden"></span>
+          </span>
+
+        </button>
+
+
+        <div class="overlay" id="js-overlay"></div>
+
+        <div class="modal-container" id="modal-1" aria-hidden="true">
+          <div tabindex="-1" data-micromodal-close>
+            <div role="dialog" aria-modal="true" aria-labelledby="modal-1-title">
+              <div id="modal-1-content">
+                <ul class="hamburger_menu" id="sp-hamburger">
+                  <li class="head_menu_content"><a class="menu-link">HOME</a></li>
+                  <li class="head_menu_content"><a class="menu-link">OUR MENU</a></li>
+                  <li class="head_menu_content"><a class="menu-link">ONLINE STORE</a></li>
+                  <li class="head_menu_content"><a class="menu-link">NEWS</a></li>
+                  <li class="head_menu_content"><a class="menu-link">SHINJUKU</a></li>
+                  <li class="head_menu_content"><a class="menu-link">SHOPLIST</a></li>
+                  <li class="head_menu_content"><a class="menu-link">RECRUIT</a></li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <script src ="assets/js/sp_menu.js"></script>
-    </nav>
-    <!--SPヘッダーメニュー -->
+        <script src="assets/js/sp_menu.js"></script>
+      </nav>
+      <!--SPヘッダーメニュー -->
 
-    <!--PCヘッダーメニュー -->
-    <nav class="pc">
-      <header class="pc_menu" id="pc-headmenu">
-        <ul class="head_menu">
-          <li class="head_menu_content"><p>HOME</p></li>
-          <li class="head_menu_content"><p>OUR MENU</p></li>
-          <li class="head_menu_content"><p>ONLINESTORE</p></li>
-          <li class="head_menu_content"><p>NEWS</p></li>
-          <li class="head_menu_content"><p>SHINJUKU</p></li>
-          <li class="head_menu_content"><p>SHOPLIST</p></li>
-          <li class="head_menu_content"><p>RECRUIT</p></li>
-        </ul>
-        <ul class="sns">
-          <li class="sns_icon"><img src="assets/images/icons8-line-50.png"width="30px"height="30px"></li>
-          <li class="sns_icon"><img src="assets/images/icons8-line-50.png"width="30px"height="30px"></li>
-        </ul>
-      </header>
-    </nav>
+      <!--PCヘッダーメニュー -->
+      <nav class="pc">
+        <header class="pc_menu" id="pc-headmenu">
+          <ul class="head_menu">
+            <li class="head_menu_content">
+              <p>HOME</p>
+            </li>
+            <li class="head_menu_content">
+              <p>OUR MENU</p>
+            </li>
+            <li class="head_menu_content">
+              <p>ONLINESTORE</p>
+            </li>
+            <li class="head_menu_content">
+              <p>NEWS</p>
+            </li>
+            <li class="head_menu_content">
+              <p>SHINJUKU</p>
+            </li>
+            <li class="head_menu_content">
+              <p>SHOPLIST</p>
+            </li>
+            <li class="head_menu_content">
+              <p>RECRUIT</p>
+            </li>
+          </ul>
+          <ul class="sns">
+            <li class="sns_icon"><img src="assets/images/icons8-line-50.png" width="30px" height="30px"></li>
+            <li class="sns_icon"><img src="assets/images/icons8-line-50.png" width="30px" height="30px"></li>
+          </ul>
+        </header>
+      </nav>
       <!--PCヘッダーメニュー -->
 
       <script src="assets/js/menu_scroll.js"></script>
-  </div>
-
-
-<div class="main">
-
-    <section class="head_visual">
-    <h1 class="catch_copy"> LIFE WITH BURGER</h1>
-    </section>
-
-    <section class="concept">
-    <p class="concept_text">
-      「アメリカであの日食べたハンバーガーを」<br>
-      その思いから、2000年に新宿で創業以来、こだわりとトレンドを凝縮し、<br>
-      一人でも、誰とでも気軽に楽しめる、<br>
-      どこよりもヤミツキなアメリカンバーガーを提供してきました。<br>
-      これからも、皆さんにとって一番身近なグルメバーガーショップを目指して。
-    </p>
-    </section>
-
-    <section class="menu">
-    <div class="menu_contents_1">
-      <div class="menu_contents_image1">
-        <img class="menu_contents_image"src="assets/images/AdobeStock_123555365.jpeg">
-      </div>
-      <div class="menu_contents_text">
-      <div style="border-bottom: 3px solid #000;"></div>
-      <h3 class="contents_h3">Present</h3>
-      <h2 class="contents_h2">BURGERS</h2>
-      <div class="introduction_text">
-      <p class="contents_text">
-        アメリカンビーフ100%のパティを使用し、種類が豊富でバーガー<br>
-        だけでも16種以上のラインナップからお選びいただけます。<br>
-        アメリカンサイズのボリューミーなハンバーガーを存分にお楽しみください。
-      </p>
-      </div>
-      <div class="view_button">
-        <a class="view_button">
-          VIEW MENU
-        </a>
-       </div>
     </div>
-  </div>
-  <div class="menu_contents_2">
-    <div class="menu_contents_image2">
-      <img class="menu_contents_image"src="assets/images/sweets.jpeg">
-    </div>
-    <div class="menu_contents_text">
-    <div style="border-bottom: 3px solid #000;"></div>
-    <nav class="pc"><div style="border-bottom: 3px solid #ffffff;"></div></nav>
-    <h3 class="contents_h3">ALWAYS</h3>
-    <h2 class="contents_h2">SWEETS</h2>
-    <p class="contents_text">
-    ワッフルやサンデーは、ベリーソースやチョコレートソースを使用し、<br>
-    フルーツやクッキー等と合わせ、可愛くデコレーションをしています。<br>
-    その日の気分でお選びください。
-    </p>
-    <div class="view_button">
-      <a class="view_button">
-        VIEW MENU
-      </a>
-     </div>
-  </div>
-</div>
-<div class="menu_contents_3">
-      <div class="menu_contents_image3">
-        <img class="menu_contents_image"src="assets/images/drink.jpeg">
-      </div>
-      <div class="menu_contents_text">
-      <div style="border-bottom: 3px solid #000;"></div>
-      <h3 class="contents_h3">SHAKE&FLOAT</h3>
-      <h2 class="contents_h2">DRINKS</h2>
-      <p class="contents_text"p>
-        シェイクやフロートをはじめアメリカンサイズでボリューム満点。<br>
-        ハンバーガーと合わせたり、ドリンクのみでもお楽しみいただけます
-      </p>
-      <div class="view_button">
-        <a class="view_button">
-          VIEW MENU
-        </a>
-       </div>
-    </div>
-  </div>
-  <div class="menu_contents_4">
-    <div class="menu_contents_image4">
-      <img class="menu_contents_image"src="assets/images/deli.jpeg">
-    </div>
-    <div class="menu_contents_text">
-    <div style="border-bottom: 3px solid #000;"></div>
-    <h3 class="contents_h3">ORDER</h3>
-    <h2 class="contents_h2">DELIVERY</h2>
-    <p class="contents_text">
-      オーダー毎に調理してお届けするデリバリーサービスを各店で提供しています。<br>
-      詳しくは各店のリンクをご確認いただき、<br>
-      本格的なアメリカンバーガーをご自宅でも、ぜひお楽しみください。
-    </p>
-    <div class="view_button">
-    <a class="view_button">
-      ORDER
-    </a>
-   </div>
-  </div>
-</div>
-<script src="assets/js/fadein.js"></script>
-</section>
 
-<section class="news">
-    <h2>NEWS</h2>
 
-    <div  class="slide">
-      <nav class="sp">
-        <span id="prev" class="prev"></span>
-        <span id="next" class="next"></span>
-        <!-- インジケーター -->
-      <ul class="indicator" id="indicator">
-      <li class="list"></li>
-      <li class="list"></li>
-      <li class="list"></li>
-    </ul>
-        </nav>
-    <div id="slide" class="news_contents">
-      <div class="news_item_link">
-          <img class="news_item_image"src="assets/images/sweets.jpeg"></img>
-          <div class="news_item_text">
-            <h2>ENJOY♪　‐BLACK FRIDAY！！</h2>
-            <h3>BLACK FRIDAY（ブラックフライデー）に合わせて、J.S. BURGERS CAFEからは ≪ ブラックレモネード ≫ が登場します！</h3>
-         </div>
-      </div>
-      <div class="news_item_link">
-        <img class="news_item_image"src="assets/images/drink.jpeg"></img>
-        <div class="news_item_text">
-          <h2>予約受付開始！「チキンボックス」&「パーティーボックス」</h2>
-          <h3>2024年パーティーBOXでMerry Christmas!</h3>
-       </div>
+    <div class="main">
+
+      <section class="head_visual">
+        <h1 class="catch_copy"> LIFE WITH BURGER</h1>
+      </section>
+
+      <section class="concept">
+        <p class="concept_text">
+          「アメリカであの日食べたハンバーガーを」<br>
+          その思いから、2000年に新宿で創業以来、こだわりとトレンドを凝縮し、<br>
+          一人でも、誰とでも気軽に楽しめる、<br>
+          どこよりもヤミツキなアメリカンバーガーを提供してきました。<br>
+          これからも、皆さんにとって一番身近なグルメバーガーショップを目指して。
+        </p>
+      </section>
+
+      <section class="menu">
+        <div class="menu_contents_1">
+          <div class="menu_contents_image1">
+            <img class="menu_contents_image" src="assets/images/AdobeStock_123555365.jpeg">
+          </div>
+          <div class="menu_contents_text">
+            <div style="border-bottom: 3px solid #000;"></div>
+            <h3 class="contents_h3">Present</h3>
+            <h2 class="contents_h2">BURGERS</h2>
+            <div class="introduction_text">
+              <p class="contents_text">
+                アメリカンビーフ100%のパティを使用し、種類が豊富でバーガー<br>
+                だけでも16種以上のラインナップからお選びいただけます。<br>
+                アメリカンサイズのボリューミーなハンバーガーを存分にお楽しみください。
+              </p>
+            </div>
+            <div class="view_button">
+              <a class="view_button">
+                VIEW MENU
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="menu_contents_2">
+          <div class="menu_contents_image2">
+            <img class="menu_contents_image" src="assets/images/sweets.jpeg">
+          </div>
+          <div class="menu_contents_text">
+            <div style="border-bottom: 3px solid #000;"></div>
+            <nav class="pc">
+              <div style="border-bottom: 3px solid #ffffff;"></div>
+            </nav>
+            <h3 class="contents_h3">ALWAYS</h3>
+            <h2 class="contents_h2">SWEETS</h2>
+            <p class="contents_text">
+              ワッフルやサンデーは、ベリーソースやチョコレートソースを使用し、<br>
+              フルーツやクッキー等と合わせ、可愛くデコレーションをしています。<br>
+              その日の気分でお選びください。
+            </p>
+            <div class="view_button">
+              <a class="view_button">
+                VIEW MENU
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="menu_contents_3">
+          <div class="menu_contents_image3">
+            <img class="menu_contents_image" src="assets/images/drink.jpeg">
+          </div>
+          <div class="menu_contents_text">
+            <div style="border-bottom: 3px solid #000;"></div>
+            <h3 class="contents_h3">SHAKE&FLOAT</h3>
+            <h2 class="contents_h2">DRINKS</h2>
+            <p class="contents_text" p>
+              シェイクやフロートをはじめアメリカンサイズでボリューム満点。<br>
+              ハンバーガーと合わせたり、ドリンクのみでもお楽しみいただけます
+            </p>
+            <div class="view_button">
+              <a class="view_button">
+                VIEW MENU
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="menu_contents_4">
+          <div class="menu_contents_image4">
+            <img class="menu_contents_image" src="assets/images/deli.jpeg">
+          </div>
+          <div class="menu_contents_text">
+            <div style="border-bottom: 3px solid #000;"></div>
+            <h3 class="contents_h3">ORDER</h3>
+            <h2 class="contents_h2">DELIVERY</h2>
+            <p class="contents_text">
+              オーダー毎に調理してお届けするデリバリーサービスを各店で提供しています。<br>
+              詳しくは各店のリンクをご確認いただき、<br>
+              本格的なアメリカンバーガーをご自宅でも、ぜひお楽しみください。
+            </p>
+            <div class="view_button">
+              <a class="view_button">
+                ORDER
+              </a>
+            </div>
+          </div>
+        </div>
+        <script src="assets/js/fadein.js"></script>
+      </section>
+
+      <section class="news">
+        <h2>NEWS</h2>
+
+        <div class="slide">
+          <nav class="sp">
+            <span id="prev" class="prev"></span>
+            <span id="next" class="next"></span>
+            <!-- インジケーター -->
+            <ul class="indicator" id="indicator">
+              <li class="list"></li>
+              <li class="list"></li>
+              <li class="list"></li>
+            </ul>
+          </nav>
+          <div id="slide" class="news_contents">
+            <div class="news_item_link">
+              <img class="news_item_image" src="assets/images/sweets.jpeg"></img>
+              <div class="news_item_text">
+                <h2>ENJOY♪　‐BLACK FRIDAY！！</h2>
+                <h3>BLACK FRIDAY（ブラックフライデー）に合わせて、J.S. BURGERS CAFEからは ≪ ブラックレモネード ≫ が登場します！</h3>
+              </div>
+            </div>
+            <div class="news_item_link">
+              <img class="news_item_image" src="assets/images/drink.jpeg"></img>
+              <div class="news_item_text">
+                <h2>予約受付開始！「チキンボックス」&「パーティーボックス」</h2>
+                <h3>2024年パーティーBOXでMerry Christmas!</h3>
+              </div>
+            </div>
+            <div class="news_item_link">
+              <img class="news_item_image" src="assets/images/deli.jpeg"></img>
+              <div class="news_item_text">
+                <h2>【池袋店限定】大流行中のアサイーボウルがJ.S. BURGERS CAFEでも...</h2>
+                <h3>＼　食べるだけで綺麗に!?　／
+                  J.S. BURGERS CAFE池袋店</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <script src="assets/js/slide.js"></script>
+
+      </section>
     </div>
-    <div class="news_item_link">
-      <img class="news_item_image"src="assets/images/deli.jpeg"></img>
-      <div class="news_item_text">
-        <h2>【池袋店限定】大流行中のアサイーボウルがJ.S. BURGERS CAFEでも...</h2>
-        <h3>＼　食べるだけで綺麗に!?　／
-          J.S. BURGERS CAFE池袋店</h3>
-     </div>
-    </div>
+
+    <footer class="credit">
+      <div style="border-bottom: 2px solid rgb(255, 148, 66)"></div>
+      <h2>J.S. BURGERS CAFE</h2>
+    </footer>
+
   </div>
-  </div>
-  
-<script src ="assets/js/slide.js"></script>
-
-</section>
- </div>
-
- <footer class="credit">
- <div style="border-bottom: 2px solid rgb(255, 148, 66)"></div>
- <h2>J.S. BURGERS CAFE</h2>
-</footer>
-
-</div>
 
 </body>
+
 </html>
