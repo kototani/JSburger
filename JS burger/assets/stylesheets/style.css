@@ -9,19 +9,22 @@ width: 100%;
     width: 100%;
 }
 
+
 /* フッター --共通-- */
 
 .credit{
     width: 100%;
     height: 300px;
     text-align: center;
-    background-color: #888;
+    background-color: #333;
     padding: 40px;
 }
 
-.credit h1{
-    font-size: 30px;
+.credit h2{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 200%;
     color: #fff;
+    line-height: 6rem;
 }
 
 
@@ -29,6 +32,17 @@ width: 100%;
 /* SP style */
 
 .pc{display: none;}
+
+.sp_menu{
+    width: 100%;
+    height: 50px;
+    position: fixed;
+    display: block;
+    background-color: #333;
+    z-index: 100;
+    padding: 10px;
+    transition: top 0.3s ease-in-out;
+}
 
 /* アクセシビリティ対策 */
 .visuallyHidden {
@@ -38,7 +52,6 @@ width: 100%;
     height: 1px;
     margin: -1px;
     overflow: hidden;
-    padding: 0;
     position: absolute;
     white-space: nowrap;
     width: 1px;
@@ -61,11 +74,10 @@ width: 100%;
   }
   /* ハンバーガーメニュー三本線 */
   .hamburger-line {
-    background-color: #000;
+    background-color: #FFF;
     height: 2px;
-    left: 0;
-    margin-left: 90%;
-    margin-top: 10px;
+    margin-right:  10px;
+    margin-top: 15px;
     position: absolute;
     right: 0;
     top: 0;
@@ -74,7 +86,7 @@ width: 100%;
   }
   .hamburger-line::before,
   .hamburger-line::after {
-    background-color: #000;
+    background-color: #FFF;
     content: "";
     display: block;
     height: 100%;
@@ -83,21 +95,23 @@ width: 100%;
     width: 100%;
   }
   .hamburger-line::before {
-    top: 10px;
+    top: 15px;
   }
-  .hamburger-line::after {
-    top: 20px;
-  }
+
+
   /* ハンバーガーメニュー三本線オープン時 */
-  .hamburger[aria-expanded="true"] .hamburger-line {
-    transform: translateY(15px) rotate(-45deg);
+  .sp_menu[aria-expanded="true"] .hamburger-line {
+    transform: translateY(14px) rotate(-45deg);
+    transition: all 0.3s ease-in-out; /* 線のアニメーション */
   }
-  .hamburger[aria-expanded="true"] .hamburger-line::before {
-    transform: translateY(-12px) translateX(20px) rotate(45deg);
+  .sp_menu[aria-expanded="true"] .hamburger-line::before {
+    transform: translateY(-14px) translateX(18px) rotate(45deg);
+    transition: all 0.3s ease-in-out; /* 線のアニメーション */
     width: 0;
   }
-  .hamburger[aria-expanded="true"] .hamburger-line::after {
-    transform: translateY(-20px) rotate(90deg);
+  .sp_menu[aria-expanded="true"] .hamburger-line::after {
+    transform: translateY(0px) rotate(90deg);
+    transition: all 0.3s ease-in-out; /* 線のアニメーション */
   }
   /* オーバーレイのスタイル */
   .overlay {
@@ -118,6 +132,7 @@ width: 100%;
     visibility: visible;
   }
   /* メニューのスタイル */
+
   .modal-container {
     height: 100%;
     position: fixed;
@@ -125,39 +140,35 @@ width: 100%;
     margin-left: 30%;
     transition: top .6s ease-in-out;
     width: 100%;
-    z-index: 20; /* オーバーレイよりも上に来るようにするため */
+    z-index: 20; /* オーバーレイよりも上に */
   }
+
   .modal-container[aria-hidden="false"] {
     overflow-y: scroll;
     top: 0;
     transition: top .6s ease-in-out;
   }
 
-
-.sp_menu{
-    width: 100%;
-    height: 50px;
-    position: fixed;
-    display: block;
-    background-color: #FCC72C;
-    z-index: 30;
-    padding: 10px;
-    top: 0;
-    transition: top 0.3s ease-in-out;
-}
-
 .hamburger_menu{
     width: 100%;
     height: 100vh;
-    text-align: center;
-    background-color: #888;
+    background-color:#000;
     z-index: 99;
     padding-top: 100px;
+    display: flex;
+    flex-flow: column;
 }
 
 .head_menu_content{
-    font-size: 20px;
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #fff;
+    margin-left: 10px;
+    margin-top: 3%;
+    line-height: 300%;
 }
+
+  /* メニューのスタイル */
 
 .head_visual{
     width: 100%;
@@ -174,19 +185,37 @@ width: 100%;
 
 .catch_copy{
  font-family: 'Anton';
- font-size: 100px;
+ font-size: 300%;
  color: aliceblue;
  position: absolute;
  text-align: center;
 }
 
+.catch_copy{
+    animation: catch_copy 2s ;
+}
+
+@keyframes  catch_copy{
+    0% {
+      transform: translateY(-400px);
+    }
+    100% {
+      transform: translateY(0);
+    }
+  }
+
 .concept{
-    padding: 10px;
-    background-color:black;
+    width: 100%;
+    height: 350px;
+    padding-top: 50px;
+    background-color:#333;
 }
 
 .concept_text{
-    font-size: 15px;
+    width: 100%;
+    height: 200px;
+    font-size: 80%;
+    margin: auto;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     text-align: center;
     color: white;
@@ -194,6 +223,14 @@ width: 100%;
 }
 
 /* サービス紹介 */
+
+.menu_contents_1,
+.menu_contents_2,
+.menu_contents_3,
+.menu_contents_4
+{   width: 100%;
+    box-sizing: border-box;
+}
 
 .menu_contents_image1 img,
 .menu_contents_image2 img,
@@ -207,29 +244,30 @@ width: 100%;
 .menu_contents_text{
    padding-top: 15px;
    padding-bottom: 40px;
-    text-align: center;
+   text-align: center;
+}
+
+.menu_contents_text h3{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 800;
+    font-size: 100%;
+    margin-top: 20px;
 }
 
 .menu_contents_text h2{
     font-family: Arial, Helvetica, sans-serif;
-    font-weight: 900;
-    font-size: 25px;
-    margin-top: 20px;
-}
-
-.menu_contents_text h1{
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight: 900;
-    font-size: 60px;
+    font-weight: 800;
+    font-size: 200%;
     margin-top: 20px;
 }
 
 .menu_contents_text p{
     font-family:Arial, Helvetica, sans-serif;
-    font-size: 16px;
-    margin-top: 40px;
-    margin-bottom: 60px;
+    font-size: 85%;
+    margin-top: 20px;
+    margin-bottom: 30px;
     line-height: 30px;
+    padding: 30px;
 }
 
 .menu_contents_text a{
@@ -237,34 +275,79 @@ width: 100%;
     height: 20px;
     padding: 15px 20px;
     border-radius: 10px;
-    background-color: #FCC72C;
+    background-color:rgb(255, 148, 66);
+    font-family:Arial, Helvetica, sans-serif;
     font-size: 16px;
     color: #fff;
     text-align: center;
     margin-bottom: 60px;
 }
 
+
+/* フェードインCSS-SP*/
+
+.menu_contents_image{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 500ms; /* フェードインにかかる時間を指定 */
+}
+
+.contents_h1{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 800ms; /* フェードインにかかる時間を指定 */
+}
+
+.contents_h2{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 800ms; /* フェードインにかかる時間を指定 */
+}
+
+.contents_text{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 900ms; /* フェードインにかかる時間を指定 */
+}
+
+.view_button{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 900ms; /* フェードインにかかる時間を指定 */
+}
+
+
+.effect-scroll {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+
+
 /* 地域活動　ニュース */
 
 .news{
-    background-color: #888;
+    background-color: #333;
     text-align: center;
     align-items: center;
     padding-top: 30px;
 }
 
-.news h1{
-    font-family:Arial, Helvetica, sans-serif;
-    font-size: 40px;
-    color: #fff;
+.news h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 200%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    color: #FFF;
 }
 
 .slide{
-    width: 100%;
+    width: 80%;
     height: 500px;
     position: relative;
     overflow: hidden;
-    padding-left: 25px;
+    margin-left: 10%;
 }
 
   .slide1 { /* スライドさせるために必要なクラス */
@@ -279,16 +362,25 @@ width: 100%;
 
 .news_contents{
     width: 300%;
-    height: 100%;
     display: flex;
+    justify-content: center;
+    align-items: center;
     margin-top: 30px;
-    transition: 1s all;
+    transition: 1s ;
 }
 
 .news_item_link{
     width: 100%;
-    height: 100%;
-    margin-right:30px;
+    height: 500px;
+    box-sizing: border-box;
+    flex-direction: column;
+    background-color: #fff;
+    border: solid 1px #888;
+}
+
+.news_item_image{
+    width: 100%;
+    height: 50%;
     box-sizing: border-box;
     flex-direction: column;
     background-color: #fff;
@@ -296,17 +388,18 @@ width: 100%;
 
 .news_item_link img{
     width: 100%;
-    height: 50%;
     object-fit: cover;
-    box-sizing: border-box;
 }
 
-.news_item_text h1{
+.news_item_text h2{
+    font-family:Arial, Helvetica, sans-serif;
     font-size: 20px;
     color: black;
 }
 
-.news_item_text h2{
+.news_item_text h3{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 10px;
     color: black;
 }
 
@@ -315,7 +408,7 @@ width: 100%;
     position: absolute;
     width: 30px;
     height: 30px;
-    left: 10%;
+    left: 15%;
     bottom: 67%;
     z-index: 10;
     cursor: pointer;
@@ -323,13 +416,13 @@ width: 100%;
     border-right: solid 3px #000;
     -webkit-transform: rotate(-135deg) translateY(-50%);
     transform: rotate(-135deg) translateY(-50%);
-  }
+}
 
 .next {
     position: absolute;
     width: 30px;
     height: 30px;
-    left: 87%;
+    right: 6%;
     bottom: 67%;
     z-index: 10;
     cursor: pointer;
@@ -337,9 +430,7 @@ width: 100%;
     border-right: solid 3px #000;
     -webkit-transform: rotate(45deg) translateY(50%);
     transform: rotate(45deg) translateY(50%);
-  }
-
-
+}
 
 }
 
@@ -358,18 +449,21 @@ width: 100%;
  font-family: 'Anton';
  font-size: 20px;
  color: aliceblue;
- top: 0;
 }
 
 .head_menu_content{
     margin-right: 30px;
 }
 
+.head_menu_content:hover {
+    color: rgb(0, 161, 126);
+    transition: 0.5s;
+}
+
 .sns {
-    display: flex; 
+    display: flex;
     margin: auto;
     list-style: none;
-    background-color: black;
 }
 
 .sns_icon{margin-right: 5px;}
@@ -377,12 +471,13 @@ width: 100%;
 .pc_menu {
     width: 100%;
     height: 110px;
-    display: flex; 
+    display: flex;
     position:fixed;
-    z-index: 1;
+    z-index: 100;
     box-sizing: border-box;
     justify-content: space-around;
-    background-color: black;
+    background: linear-gradient(180deg, #555,#333);
+    transition: top 0.3s ease-in-out;
 }
 
 /* PC版メインビジュアル */
@@ -408,14 +503,27 @@ width: 100%;
  text-align: center;
 }
 
+.catch_copy{
+    animation: catch_copy 2s ;
+}
+
+@keyframes  catch_copy{
+    0% {
+    transform: translateY(-400px);
+    }
+    100% {
+    transform: translateY(0);
+    }
+    }
+
 .concept{
-    height: 450px;
+    height: 40%;
     padding: 80px;
-    background-color:black;
+    background-color:#333;
 }
 
 .concept_text{
-    font-size: 20px;
+    font-size: 100%;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
     text-align: center;
     color: white;
@@ -428,18 +536,28 @@ width: 100%;
     width: 100%;
 }
 
-.menu_contents--1,
-.menu_contents--2,
-.menu_contents--3,
-.menu_contents--4
+.menu_contents_1,
+.menu_contents_2,
+.menu_contents_3,
+.menu_contents_4
 {   width: 100%;
     height: 600px;
     display: flex;
     box-sizing: border-box;
 }
 
+.menu_contents_2
+{background-color: #333;
+color: #FFF;
+}
+
+.menu_contents_4{
+background-color:#dbdbdb;
+color: #000;
+}
+
 .menu_contents_image1,
-.menu_contents_image3 
+.menu_contents_image3
 {   width: 50%;
     height: 600px;
     object-fit: cover;
@@ -470,14 +588,14 @@ width: 100%;
     text-align: center;
 }
 
-.menu_contents_text h2{
+.menu_contents_text h3{
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 900;
     font-size: 25px;
     margin-top: 20px;
 }
 
-.menu_contents_text h1{
+.menu_contents_text h2{
     font-family: Arial, Helvetica, sans-serif;
     font-weight: 900;
     font-size: 60px;
@@ -486,51 +604,104 @@ width: 100%;
 
 .menu_contents_text p{
     font-family:Arial, Helvetica, sans-serif;
-    font-size: 16px;
+    font-size: 100%;
     margin-top: 40px;
     margin-bottom: 60px;
     line-height: 30px;
 }
+
 
 .menu_contents_text a{
     width: 150px;
     height: 20px;
     padding: 15px 20px;
     border-radius: 10px;
+    background-color: rgb(255, 148, 66);
+    font-family:Arial, Helvetica, sans-serif;
     font-size: 16px;
     color: #fff;
     text-align: center;
+    margin-bottom: 60px;
 }
+
+/* フェードインCSS  PC */
+
+.contents_h2{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 800ms; /* フェードインにかかる時間を指定 */
+}
+
+.contents_h3{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 800ms; /* フェードインにかかる時間を指定 */
+}
+
+.contents_text{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 900ms; /* フェードインにかかる時間を指定 */
+}
+
+.contents_text{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 900ms; /* フェードインにかかる時間を指定 */
+}
+
+.view_button{
+    opacity: 0;
+    transform: translate(0, 100px); /* フェードインで動く高さを指定 */
+    transition: all 900ms; /* フェードインにかかる時間を指定 */
+}
+
+.effect-scroll {
+    opacity: 1;
+    transform: translate(0, 0);
+  }
 
 /* 地域活動　ニュース */
 
 .news{
-    background-color: #888;
+    background-color: #333;
     text-align: center;
     align-items: center;
     padding: 10%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
 }
 
 
-.shop_news h1{
-    font-family:Arial, Helvetica, sans-serif;
-    font-size: 40px;
-    color: #fff;
+.news h2{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    font-size: 60px;
+    margin-top: 20px;
+    color: #FFF;
 }
 
 .news_contents{
+    width: 100%;
     display: flex;
+    justify-content: center;
     align-items: center;
     margin-top: 30px;
 }
 
 .news_item_link{
-    width: 40%;
+    width: 45%;
     height: 500px;
     margin-right:30px;
     box-sizing: border-box;
+    overflow: hidden;
     flex-direction: column;
     background-color: #fff;
+    border:solid 1px #888;
 }
 
 .news_item_link img{
@@ -540,17 +711,37 @@ width: 100%;
     box-sizing: border-box;
 }
 
-.news_item_text h1{
+.news_item_text{
+    padding: 15px;
+    text-align: left;
+    color: #000;
+}
+
+.news_item_text:hover{
+    color: rgb(255, 148, 66);
+}
+
+
+.news_item_text h2{
     font-family:Arial, Helvetica, sans-serif;
-    font-size: 30px;
-    color: black;
+    margin-top: 30px;
+    font-size: 80%;
+    line-height: 1.5rem;
 }
 
 .news_item_text h2{
     font-family:Arial, Helvetica, sans-serif;
-    font-size: 10px;
-    color: black;
+    font-size: 20px;
+    color: #000;
 }
+
+.news_item_text h2:hover{
+    color: rgb(255, 148, 66);
+}
+
+
+
+
 
 
 }
